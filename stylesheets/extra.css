@@ -30,9 +30,8 @@
   --md-text-font: "IBM Plex Sans";
   --md-code-font: "IBM Plex Mono";
   --hz-display: "Archivo", "IBM Plex Sans", sans-serif;
-  --hz-petrol: #10302b;
-  --hz-petrol-wall: #1d473f;
-  --hz-stone: #e89356;
+  --hz-petrol: #13262a;
+  --hz-stone: #f9b64e;
 }
 
 [data-md-color-scheme="default"] {
@@ -46,15 +45,15 @@
   --md-default-fg-color--lighter: #a5b1ae;
   --md-default-fg-color--lightest: #dfe6e4;
   --md-typeset-color: #22302d;
-  --md-typeset-a-color: #14594d;
-  --md-accent-fg-color: #a34f17;
-  --md-accent-fg-color--transparent: #d9793a1f;
+  --md-typeset-a-color: #176866;
+  --md-accent-fg-color: #b23524;
+  --md-accent-fg-color--transparent: #de4f3c1f;
   --md-code-bg-color: #f1f5f4;
   --md-code-fg-color: #1e2b28;
   --hz-line: #d5dedb;
   --hz-rule: #14211e;
   --hz-panel: #f4f7f6;
-  --hz-mark: #d9793a;
+  --hz-mark: #de4f3c;
 }
 
 [data-md-color-scheme="slate"] {
@@ -71,15 +70,15 @@
   --md-default-fg-color--lighter: #586b66;
   --md-default-fg-color--lightest: #233430;
   --md-typeset-color: #d3dcd9;
-  --md-typeset-a-color: #8fcdbf;
-  --md-accent-fg-color: #e89356;
-  --md-accent-fg-color--transparent: #e8935626;
+  --md-typeset-a-color: #7fcfc4;
+  --md-accent-fg-color: #f9b64e;
+  --md-accent-fg-color--transparent: #f9b64e26;
   --md-code-bg-color: #14221f;
   --md-code-fg-color: #d3dcd9;
   --hz-line: #263833;
   --hz-rule: #6f827d;
   --hz-panel: #12201d;
-  --hz-mark: #e89356;
+  --hz-mark: #f0684f;
 }
 
 /* Header: the wordmark, the release, plain links */
@@ -151,14 +150,12 @@
 /* Start page: the mark, and one file under the four ways to reach it */
 .hz-front { background: var(--hz-petrol); color: #f3f6f4; overflow: hidden; }
 .hz-front__top { position: relative; padding: 3.4rem .8rem 3.6rem; box-sizing: border-box; }
-.hz-front__text { position: relative; max-width: 34rem; }
-.hz-front__mark { position: absolute; right: .8rem; top: .9rem; height: 17.4rem; width: auto; }
-.hz-front__shell { fill: var(--hz-petrol-wall); }
-.hz-front__seed { fill: var(--hz-stone); }
+.hz-front__text { position: relative; max-width: min(34rem, 100% - 18rem); }
+.hz-front__mark { position: absolute; right: .8rem; top: 1.2rem; height: calc(100% - 2.4rem); max-height: 15rem; width: auto; }
 .hz-front h1 { font-family: var(--hz-display); font-stretch: 116%; font-weight: 600; font-size: clamp(1.45rem, 3.4vw, 2.35rem); line-height: 1.12;
   letter-spacing: -.015em; margin: 0 0 .9rem; max-width: 20em; text-wrap: balance; }
 .hz-front p { margin: 0; font-size: .92rem; line-height: 1.55; color: #c8d6d2; }
-.hz-ways { position: relative; margin: 0; background: var(--hz-petrol); border-top: 1px solid #3c625a; }
+.hz-ways { position: relative; margin: 0; background: var(--hz-petrol); border-top: 1px solid #3a5257; }
 .hz-ways ul { list-style: none; margin: 0 auto; padding: 1.1rem .8rem 0; box-sizing: border-box; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.1rem 1.4rem; }
 .hz-ways strong { display: block; font-family: var(--hz-display); font-stretch: 108%; font-weight: 600; font-size: .82rem; margin-bottom: .25rem; }
 .hz-ways code { font-family: var(--md-code-font-family); font-size: .62rem; line-height: 1.5; color: #a9beb8; overflow-wrap: anywhere; }
@@ -198,14 +195,13 @@ html .md-footer-meta.md-typeset .hz-footer-links a { color: #f3f6f4; }
 
 @media screen and (max-width: 59.984375em) {
   .hz-ways ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .hz-front__mark { height: 16rem; }
-  .hz-front__text { max-width: 26rem; }
+  .hz-front__text { max-width: min(26rem, 100% - 15rem); }
 }
 @media screen and (max-width: 44.984375em) {
   .md-typeset h1 { font-size: 1.35rem; }
   .hz-front__top { padding: 8.2rem .8rem 1.8rem; }
   .hz-front__mark { left: .8rem; right: auto; top: 1.6rem; height: 5.6rem; }
-  .hz-front__shell { fill: #f3f6f4; }
+  .hz-front__text { max-width: none; }
   .md-typeset .hz-index > section, .md-typeset :is(.hz-index, .hz-list) dl, .md-typeset .hz-notes { grid-template-columns: minmax(0, 1fr); }
   .md-typeset .hz-index h2 { margin-bottom: .5rem; }
   .md-typeset :is(.hz-index, .hz-list) dt { padding-bottom: 0; }
@@ -214,10 +210,10 @@ html .md-footer-meta.md-typeset .hz-footer-links a { color: #f3f6f4; }
 
 /* Code colours from the same palette */
 :root {
-  --md-code-hl-keyword-color: #14584d;
-  --md-code-hl-function-color: #14584d;
+  --md-code-hl-keyword-color: #176866;
+  --md-code-hl-function-color: #176866;
   --md-code-hl-name-color: inherit;
-  --md-code-hl-constant-color: #14584d;
+  --md-code-hl-constant-color: #176866;
   --md-code-hl-number-color: #9c4a14;
   --md-code-hl-special-color: #9c4a14;
   --md-code-hl-string-color: #3f6212;
