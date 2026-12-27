@@ -1,0 +1,88 @@
+# Hafiz single-node edge: one nginx for TLS, routing and the Collabora paths.
+# Fill in <host> and the TLS cert paths. Container/service names
+# assume the reference docker-compose (hafiz, collabora, webdav).
+#
+# What this file bakes in (the pieces that otherwise break):
+#   - TLS termination + HTTP→HTTPS redirect
+#   - Collabora iframe: NO X-Frame-Options: DENY on editor paths
+#   - Collabora WebSocket: upgrade + long read timeout on /cool
+#   - Real client IP: X-Forwarded-For / X-Real-IP to the backend
+#   - Routing: /browser /cool /hosting → Collabora, /webdav → gateway,
+#     everything else → Hafiz
+
+map $http_upgrade $connection_upgrade { default upgrade; '' close; }
+
+# Re-resolve container IPs at runtime (docker embedded DNS).
+resolver 127.0.0.11 valid=30s ipv6=off;
+
+# ---- HTTP → HTTPS ----
+server {
+    listen 80;
+    server_name <host>;
+    return 301 https://$host$request_uri;
+}
+
+# ---- HTTPS edge ----
+server {
+    listen 443 ssl;
+    http2 on;
+    server_name <host>;
+
+    ssl_certificate     /etc/nginx/tls/fullchain.pem;   # <-- your cert
+    ssl_certificate_key /etc/nginx/tls/privkey.pem;      # <-- your key
+    ssl_protocols TLSv1.2 TLSv1.3;
+
+    client_max_body_size 0;          # allow large S3 PUT / uploads
+    proxy_http_version 1.1;
+
+    set $hafiz     "http://hafiz:9000";
+    set $collabora "http://collabora:9980";
+    set $webdav    "http://webdav:8080";
+
+    # Common forwarded headers → correct client IP + scheme for the backend.
+    proxy_set_header Host              $host;
+    proxy_set_header X-Real-IP         $remote_addr;
+    proxy_set_header X-Forwarded-For   $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto https;
+
+    # --- Collabora CODE (Office editor). Served under the same host. ---
+    # IMPORTANT: do NOT add X-Frame-Options here; let Collabora's own
+    # `Content-Security-Policy: frame-ancestors <host>` govern framing.
+    # If a global add_header X-Frame-Options exists elsewhere, clear it:
+    #   add_header X-Frame-Options "" always;   # (uncomment if needed)
+    location ^~ /browser              { proxy_pass $collabora; }
+    location ^~ /hosting/discovery    { proxy_pass $collabora; }
+    location ^~ /hosting/capabilities { proxy_pass $collabora; }
+    location ^~ /cool {
+        proxy_pass $collabora;
+        proxy_set_header Upgrade    $http_upgrade;   # WebSocket
+        proxy_set_header Connection $connection_upgrade;
+        proxy_read_timeout  3600s;                   # long editing session
+        proxy_send_timeout  3600s;
+    }
+
+    # --- WebDAV gateway ---
+    location /webdav {
+        proxy_pass $webdav;
+        proxy_set_header X-Forwarded-Prefix /webdav;
+        proxy_read_timeout 300s;
+    }
+
+    # --- Hafiz: S3 API + Documents portal + admin console + WOPI host ---
+    location / {
+        proxy_pass $hafiz;
+        proxy_read_timeout 300s;      # large GET / slow backend
+        proxy_send_timeout 300s;
+    }
+}
+
+# Corresponding Hafiz env (docker-compose) so the split URLs line up:
+#   HAFIZ_PUBLIC_URL=https://<host>
+#   HAFIZ_COLLABORA_URL=https://<host>                     # browser base
+#   HAFIZ_COLLABORA_DISCOVERY_URL=http://collabora:9980    # internal fetch
+#   HAFIZ_TRUSTED_PROXIES=172.16.0.0/12,10.0.0.0/8         # docker bridge(s)
+#
+# Collabora env:
+#   domain=<host-with-escaped-dots>       e.g. hafiz\.example\.com
+#   aliasgroup1=https://<host>
+#   extra_params=--o:ssl.enable=false --o:ssl.termination=true --o:net.frame_ancestors=<host>

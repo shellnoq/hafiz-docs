@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://docs.hafiz.e2esolutions.tech/sitemap.xml
+Sitemap: https://docs.hafiz.e2esolutions.tech/tr/sitemap.xml
