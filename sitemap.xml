@@ -2,294 +2,294 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/release-notes/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/support/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/api/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/api/authentication/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/api/buckets/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/api/cluster-replication/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/api/errors/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/api/objects/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/api/s3-compatibility/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/architecture/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/architecture/components/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/architecture/high-availability/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/architecture/security/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/cli/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/cli/commands/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/deployment/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/deployment/cluster-expansion/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/deployment/cluster/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/deployment/docker/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/deployment/edge-and-sizing/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/deployment/enterprise-linux/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/deployment/kubernetes/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/deployment/production/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/deployment/tls/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/getting-started/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/getting-started/configuration/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/getting-started/evaluation/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/getting-started/installation/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/getting-started/mount/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/getting-started/quickstart/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/getting-started/requirements/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/getting-started/usage-and-install/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/getting-started/webdav-windows/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/getting-started/windows-clients/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/getting-started/wopi/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/integrations/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/integrations/clickhouse/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/integrations/collabora/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/integrations/nextcloud/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/integrations/rclone/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/operations/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/operations/admin-panel/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/operations/backup/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/operations/durability/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/operations/gateways/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/operations/key-rotation/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/operations/licensing/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/operations/migrate-from-minio/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/operations/migration/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/operations/monitoring/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/operations/one-way-transfer/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/operations/records-and-insights/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/operations/sizing/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/operations/storage-maintenance/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/operations/support-policy/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/operations/troubleshooting/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/operations/upgrading/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/operations/workload-profiles/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/user-guide/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/user-guide/access-control/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/user-guide/buckets/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/user-guide/document-library/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/user-guide/encryption/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/user-guide/event-notifications/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/user-guide/object-lock/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/user-guide/objects/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/user-guide/portal/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/user-guide/protection/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/user-guide/search/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/user-guide/team-spaces/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/user-guide/versioning/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://docs.hafiz.e2esolutions.tech/user-guide/workflow/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
 </urlset>
